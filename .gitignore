@@ -1,0 +1,14 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+
+# Generated caches
+__pycache__/
+.pytest_cache/
+
+
+.agents
